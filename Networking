@@ -1,0 +1,94 @@
+# Day 1: Networking Fundamentals | 90DaysOfDevOps 🚀
+As part of my 90DaysOfDevOps journey, I started learning networking fundamentals. Before moving towards cloud and DevOps, I wanted to understand how computers communicate with each other.
+Here are the three things I explored.
+## 1. OSI Model and TCP/IP Model
+The OSI model explains how data travels from one device to another. It has seven layers:
+
+| Layer | Name | Example |
+|---|---|---|
+| 7 | Application | HTTP, DNS, FTP |
+| 6 | Presentation | Encryption, JPEG |
+| 5 | Session | Session management |
+| 4 | Transport | TCP, UDP |
+| 3 | Network | IP, Routing |
+| 2 | Data Link | MAC, Ethernet |
+| 1 | Physical | Cables, Wi-Fi signals |
+
+**Real-life example:** When I send a WhatsApp message, data passes through different networking functions before reaching the receiver.
+I also learned about the TCP/IP model, which has four layers:
+1. Application
+2. Transport
+3. Internet
+4. Network Access
+
+**Key learning:** OSI has 7 layers, while TCP/IP has 4 layers. Both help us understand network communication.
+
+## 2. Important Protocols and Port Numbers
+
+I learned that protocols are rules used for communication, while port numbers help identify different services running on a system.
+
+Some important protocols and their default ports:
+
+| Protocol | Port | Purpose |
+|---|---:|---|
+| HTTP | 80 | Website communication |
+| HTTPS | 443 | Secure website communication |
+| SSH | 22 | Remote server access |
+| FTP | 21 | File transfer |
+| DNS | 53 | Domain name resolution |
+| SMTP | 25 | Sending emails |
+| MySQL | 3306 | Database communication |
+| MongoDB | 27017 | Database communication |
+| Jenkins | 8080 | Web interface |
+
+### Can IP addresses and port numbers change?
+
+Yes!
+
+- IP addresses can change depending on network configuration.
+- Port numbers have standard defaults, but they can also be changed.
+
+For example:
+
+`192.168.1.10:80`
+
+Here, `192.168.1.10` is the IP address and `80` is the port number.
+
+## 3. AWS EC2 and Security Groups
+
+I also explored two important AWS concepts.
+
+**EC2 (Elastic Compute Cloud)**
+
+EC2 provides virtual servers in the cloud. We can use these servers to host applications, run services and perform deployments.
+
+**Security Groups**
+
+Security Groups act like virtual firewalls for AWS resources.
+
+They control two types of traffic:
+
+- Inbound: Traffic coming into an instance.
+- Outbound: Traffic going out from an instance.
+
+For example:
+- Port 22 – SSH access.
+- Port 80 – HTTP access.
+- Port 443 – HTTPS access.
+
+I also learned that Security Groups are stateful, meaning response traffic is automatically allowed.
+
+## Key Takeaways
+
+Through this challenge, I learned:
+
+- How the OSI and TCP/IP models work.
+- Important networking protocols and port numbers.
+- The difference between IP addresses and ports.
+- Basic AWS EC2 concepts.
+- How Security Groups control network traffic.
+
+**Conclusion**
+This was a good starting point in my DevOps journey. I'm learning networking step by step and understanding how these concepts are used in real-world infrastructure.
+Still learning, still exploring, and moving one step closer to becoming a DevOps Engineer! 🚀
+#90DaysOfDevOps #Networking #DevOps #AWS #EC2 #Linux #LearningInPublic
