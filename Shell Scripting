@@ -1,0 +1,107 @@
+🚀 Week 3 – Bash Scripting | 90 Days of DevOps
+1. User Account Management
+Objective: Create a Bash script to manage Linux user accounts using command-line arguments.
+
+The script supports the following operations:
+- Create User (-c, --create): Prompts for a username and password, checks whether the user already exists, and creates the account.
+- Delete User (-d, --delete): Checks whether the user exists before deleting the account.
+- Reset Password (-r, --reset): Allows resetting the password of an existing user.
+- List Users (-l, --list): Displays usernames and their corresponding UIDs.
+- Help (-h, --help): Displays script usage and available options.
+Concepts learned:
+- Bash command-line arguments.
+- Conditional statements (if, else).
+- User management commands.
+- Reading user input.
+- Error handling and validation.
+- Functions and script options.
+File: user_management.sh
+2. Automated Backup & Recovery Using Cron
+Objective: Create a Bash script to automate directory backups and manage old backups using a rotation mechanism.
+
+The script performs the following operations:
+- Accepts a directory path as a command-line argument.
+- Creates timestamped backup directories.
+- Copies files from the specified directory into the backup directory.
+- Checks existing backups.
+- Retains only the latest three backups.
+- Automatically removes older backups.
+Example backup directory names:
+backup_2026-12-26_10-30-45
+backup_2026-12-26_12-30-45
+backup_2026-12-26_15-30-45
+Concepts learned:
+- Bash command-line arguments.
+- Date and timestamp handling.
+- File and directory operations.
+- Backup automation.
+- Sorting and deleting old backups.
+- Cron job scheduling.
+File: backup_with_rotation.sh
+▶️ How to Run the Scripts
+User Management Script
+Give execute permission:
+chmod +x user_management.sh
+Run the script:
+./user_management.sh --help
+Available options:
+./user_management.sh -c
+./user_management.sh -d
+./user_management.sh -r
+./user_management.sh -l
+./user_management.sh -h
+Backup Script
+Give execute permission:
+chmod +x backup_with_rotation.sh
+Run the backup script by passing a directory path:
+./backup_with_rotation.sh /home/ubuntu/documents
+The script creates a timestamped backup and maintains only the latest three backups.
+Scheduling with Cron
+Open the cron configuration:
+crontab -e
+Example: Schedule a backup every day at 11 PM.
+0 23 * * * /home/ubuntu/backup_with_rotation.sh /home/ubuntu/documents
+🎯 Learning Outcomes
+Through these challenges, I explored:
+- User account creation, deletion, and password management.
+- Bash functions, conditions, and command-line arguments.
+- Linux user administration commands.
+- File handling and directory operations.
+- Timestamp-based backup creation.
+- Backup rotation and automated cleanup.
+- Cron jobs for scheduled automation.
+- Error handling and input validation.
+
+📌 Conclusion
+Week 3 helped me understand how Bash scripting can automate repetitive Linux administration tasks. Building user management and backup scripts gave me practical exposure to automation, account management, and basic backup strategies used in DevOps environments.
+
+Both challenges, their Bash scripts, and implementation details are included in this repository.
+
+Important security note: Passwords should never be displayed in terminal success messages or stored in plain text. Use secure password input and system password-management commands.
+
+Reference: 90 Days of DevOps – TrainWithShubham · Week 3 Challenge Repository. GitHub+1
+
+short and proper
+🚀 Week 3 – Bash Scripting | 90 Days of DevOps
+Overview
+As part of the 90 Days of DevOps Challenge, Week 3 focused on Bash scripting and Linux automation. I worked on two hands-on challenges:
+1. User Account Management
+Created a Bash script (user_management.sh) to:
+- Create and delete user accounts.
+- Reset user passwords.
+- List users with their UIDs.
+- Display help and usage information.
+2. Automated Backup & Recovery
+Created a Bash script (backup_with_rotation.sh) to:
+- Accept a directory path as input.
+- Create timestamped backups.
+- Retain only the latest three backups.
+- Automatically remove older backups.
+- Explore scheduling backups using cron jobs.
+
+🚀 Week 3: Linux Automation with Bash Scripting | MyBlog
+As part of the 90 Days of DevOps Challenge, Week 3 focused on practical Bash scripting and Linux automation.
+I worked on two challenges: User Account Management, where I created a script to create, delete, reset passwords, and list Linux users using command-line arguments; 
+and Automated Backup & Recovery, where I developed a script to create timestamp-based backups and maintain only the latest three backups using a rotation mechanism. 
+I also explored cron jobs for scheduling automated backups. 
+These hands-on exercises helped me strengthen my Bash scripting skills and understand how repetitive Linux administration tasks can be automated.
