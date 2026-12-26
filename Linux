@@ -1,0 +1,54 @@
+
+Week 2: Linux System Administration & Automation
+
+As part of Week 2 of the 90 Days of DevOps challenge, I completed six hands-on tasks focused on Linux system administration and automation.
+1. User & Group Management
+- Created a new Linux user devops_user.
+- Created a group devops_team and added the user to it.
+- Configured the user password and sudo access.
+- Explored SSH login restrictions through sshd_config.
+
+2. File & Directory Permissions
+- Created /devops_workspace and project_notes.txt.
+- Practised managing file and directory permissions using chmod and chown.
+- Configured permissions so the owner can read and write, the group can only read, and others have no access.
+- Verified permissions using ls -l.
+
+3. Log File Analysis Using AWK, Grep & Sed
+- Downloaded the Linux_2k.log file from the LogHub GitHub repository.
+- Used grep to search for error messages.
+- Used awk to extract timestamps and log information.
+- Used sed to replace IP addresses with [REDACTED].
+- Explored log frequency analysis using sort, uniq, and head.
+
+4. Volume Management & Disk Usage
+- Created the /mnt/devops_data directory.
+- Practised mounting a volume using a volume or loop device.
+- Verified mounted storage and disk usage using df -h and mount.
+
+5. Process Management & Monitoring
+- Started a background process using ping.
+- Monitored running processes using ps, top, and htop.
+- Practised terminating processes using kill.
+- Verified that the process had stopped successfully.
+
+6. Backup Automation Using Shell Scripting
+- Created a shell script to back up the /devops_workspace directory.
+- Used tar to create compressed .tar.gz backup files.
+- Used the date command to generate date-based backup filenames.
+- Configured cron jobs to automate scheduled backups.
+- Added a success message displayed in green text using echo -e.
+
+Learning Outcome
+Through these hands-on tasks, I gained practical experience with Linux user management, permissions, log analysis, storage management, process monitoring, and shell scripting.
+
+I also improved my understanding of how Linux administration and automation are used in real-world DevOps environments.
+
+All task implementations, commands, scripts, and practical work are uploaded to this GitHub repository. 🚀
+
+📖 Week 2 – Linux System Administration & Automation: My Learning Blog
+
+As part of the 90 Days of DevOps Challenge, I completed Week 2 by exploring Linux system administration and automation.
+I worked on user and group management, file permissions, log analysis using Grep, AWK, and Sed, volume management, process monitoring, and backup automation using shell scripting and cron jobs. 
+Through these hands-on tasks, I gained practical experience with Linux commands and their real-world applications in DevOps.
+All six tasks and their implementations are documented in this repository.
